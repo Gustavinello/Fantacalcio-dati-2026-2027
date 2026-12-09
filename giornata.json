@@ -1,6 +1,7921 @@
 {
   "giornata": 15,
-  "aggiornato_il": "2026-12-09 15:39 UTC",
-  "updates": [],
-  "players": []
+  "aggiornato_il": "2026-12-09 15:52 UTC",
+  "updates": [
+    {
+      "name": "Bertola",
+      "status": "INJURED",
+      "note": "problema muscolare alla coscia destra, out contro Frosinone"
+    },
+    {
+      "name": "Zanoli",
+      "status": "INJURED",
+      "note": "lesione muscolare adduttore sinistro, rientro fine dicembre"
+    },
+    {
+      "name": "Piotrowski",
+      "status": "INJURED",
+      "note": "trauma distrattivo al polpaccio sinistro, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Davis K.",
+      "status": "INJURED",
+      "note": "lesione al bicipite femorale destro, ipotesi rientro da fine gennaio"
+    },
+    {
+      "name": "Gueye",
+      "status": "INJURED",
+      "note": "problema alla caviglia, rientro da fine gennaio"
+    },
+    {
+      "name": "Birligea",
+      "status": "INJURED",
+      "note": "problema muscolare al bicipite femorale destro, rientro metà dicembre"
+    },
+    {
+      "name": "Kvernadze",
+      "status": "DOUBT",
+      "note": "risentimento del muscolo peroneo lungo di sinistra, in dubbio impiego a Udine"
+    },
+    {
+      "name": "0:06",
+      "status": "DOUBT",
+      "note": "In dubbio"
+    },
+    {
+      "name": "/",
+      "status": "DOUBT",
+      "note": "In dubbio"
+    },
+    {
+      "name": "2:30",
+      "status": "DOUBT",
+      "note": "In dubbio"
+    },
+    {
+      "name": "Coppa Italia, Juventus-Sassuolo: le formazioni ufficialiSky logo",
+      "status": "DOUBT",
+      "note": "In dubbio"
+    },
+    {
+      "name": "Fluid logo",
+      "status": "DOUBT",
+      "note": "In dubbio"
+    },
+    {
+      "name": "Mendy P.",
+      "status": "SUSPENDED",
+      "note": "Squalificato"
+    },
+    {
+      "name": "Deiola",
+      "status": "SUSPENDED",
+      "note": "Squalificato"
+    },
+    {
+      "name": "Mina",
+      "status": "INJURED",
+      "note": "lesione di basso grado al quadricipite femorale, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Liteta",
+      "status": "INJURED",
+      "note": "noie fisiche, da valutare convocazione contro il Venezia"
+    },
+    {
+      "name": "Felici",
+      "status": "INJURED",
+      "note": "rottura del legamento crociato anteriore, ipotesi rientro da marzo"
+    },
+    {
+      "name": "Sverko",
+      "status": "INJURED",
+      "note": "problema all'anca, rientro fine dicembre"
+    },
+    {
+      "name": "Franjic",
+      "status": "INJURED",
+      "note": "problema alla spalla, rientro dalla fine di dicembre"
+    },
+    {
+      "name": "Kofler",
+      "status": "DOUBT",
+      "note": "sovraccarico post-traumatico al ginocchio destro, in dubbio dal 1' contro il Venezia"
+    },
+    {
+      "name": "Gaspar K.",
+      "status": "SUSPENDED",
+      "note": "Squalificato"
+    },
+    {
+      "name": "Bowie",
+      "status": "SUSPENDED",
+      "note": "Squalificato"
+    },
+    {
+      "name": "Kaba",
+      "status": "INJURED",
+      "note": "lesione di primo grado al bicipite femorale della coscia destra, rientro da fine dicembre"
+    },
+    {
+      "name": "Berisha M.",
+      "status": "INJURED",
+      "note": "lesione di primo grado del terzo inferiore del retto femorale della gamba destra, ipotesi rientro dalla prima metà di gennaio"
+    },
+    {
+      "name": "Gandelman",
+      "status": "INJURED",
+      "note": "fastidio alla schiena, da valutare per Cagliari"
+    },
+    {
+      "name": "Pierotti",
+      "status": "INJURED",
+      "note": "frattura composta del malleolo mediale della caviglia destra, ipotesi rientro da gennaio"
+    },
+    {
+      "name": "Ilic",
+      "status": "INJURED",
+      "note": "lesione miotendinea del retto femorale sinistro con lesione parziale del tendine, rientro da aprile"
+    },
+    {
+      "name": "Boloca",
+      "status": "INJURED",
+      "note": "problema al ginocchio, da valutare rientro da fine dicembre"
+    },
+    {
+      "name": "Konè I.",
+      "status": "INJURED",
+      "note": "rottura di tibia e perone gamba sinistra, rientro da fine dicembre"
+    },
+    {
+      "name": "Adzic",
+      "status": "INJURED",
+      "note": "problema al ginocchio, campionato finito"
+    },
+    {
+      "name": "Leysen F.",
+      "status": "INJURED",
+      "note": "lesione crociato anteriore del ginocchio sinistro, ipotesi rientro da aprile"
+    },
+    {
+      "name": "Tiago Gabriel",
+      "status": "DOUBT",
+      "note": "noie fisiche, in dubbio dal 1' a Cagliari"
+    },
+    {
+      "name": "Turati",
+      "status": "DOUBT",
+      "note": "problema fisico, da valutare per Lecce"
+    },
+    {
+      "name": "Milla",
+      "status": "INJURED",
+      "note": "problema muscolare alla gamba, da valutare contro Bologna"
+    },
+    {
+      "name": "Rodriguez Je.",
+      "status": "INJURED",
+      "note": "problema muscolare al quadricipite alto, rientro dalla seconda metà dicembre"
+    },
+    {
+      "name": "Kean",
+      "status": "INJURED",
+      "note": "problema osseo alla gamba destra, ipotesi rientro da fine gennaio"
+    },
+    {
+      "name": "Happonen",
+      "status": "INJURED",
+      "note": "trauma distorsivo del quinto dito della mano sinistra, rientro dalla metà di dicembre"
+    },
+    {
+      "name": "Holm",
+      "status": "INJURED",
+      "note": "problema al tendine della coscia destra, ipotesi rientro da fine febbraio"
+    },
+    {
+      "name": "Enem",
+      "status": "INJURED",
+      "note": "problema al tendine d'Achille, out contro il Como"
+    },
+    {
+      "name": "Dele-Bashiru",
+      "status": "SUSPENDED",
+      "note": "Squalificato"
+    },
+    {
+      "name": "Marusic",
+      "status": "INJURED",
+      "note": "problema muscolare alla gamba, rientro da inizio gennaio"
+    },
+    {
+      "name": "Sutalo J.",
+      "status": "INJURED",
+      "note": "problema muscolare al flessore, rientro fine dicembre"
+    },
+    {
+      "name": "Rensch",
+      "status": "INJURED",
+      "note": "lesione di secondo grado dell'adduttore, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Wesley",
+      "status": "INJURED",
+      "note": "lesione di grado intermedio del muscolo adduttore lungo della gamba sinistra, tentativo rientro dalla prima metà di gennaio"
+    },
+    {
+      "name": "Pellegrini Lo.",
+      "status": "INJURED",
+      "note": "lesione di alto grado in corrispondenza della giunzione muscolo - tendinea distale del muscolo semitendinoso della coscia destra, rientro dalla fine di dicembre"
+    },
+    {
+      "name": "Tavares N.",
+      "status": "DOUBT",
+      "note": "noie muscolari al flessore, in dubbio dal 1' contro la Roma"
+    },
+    {
+      "name": "Bastoni",
+      "status": "INJURED",
+      "note": "risentimento al quadricipite della coscia sinistra, tentativo rientro da metà dicembre"
+    },
+    {
+      "name": "Carlos Augusto",
+      "status": "INJURED",
+      "note": "lieve risentimento al soleo della gamba destra, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Calhanoglu",
+      "status": "INJURED",
+      "note": "risentimento muscolare ai flessori della coscia destra, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Cacciamani",
+      "status": "INJURED",
+      "note": "elongazione al bicipite femorale della coscia sinistra, rientro dalla metà di dicembre"
+    },
+    {
+      "name": "Belghali",
+      "status": "INJURED",
+      "note": "infiammazione al ginocchio, assente contro l'Inter"
+    },
+    {
+      "name": "Rodriguez R.",
+      "status": "INJURED",
+      "note": "lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, da valutare convocazione nella 15a"
+    },
+    {
+      "name": "Fabbian",
+      "status": "SUSPENDED",
+      "note": "Squalificato"
+    },
+    {
+      "name": "Britschgi",
+      "status": "INJURED",
+      "note": "distrazione di basso grado al flessore della coscia destra, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Pongracic",
+      "status": "INJURED",
+      "note": "lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Valdepenas",
+      "status": "INJURED",
+      "note": "problema muscolare alla gamba, out a Parma"
+    },
+    {
+      "name": "Viery",
+      "status": "INJURED",
+      "note": "lesione del capo lungo del bicipite femorale della coscia sinistra, rientro dalla metà di dicembre"
+    },
+    {
+      "name": "Parisi",
+      "status": "INJURED",
+      "note": "infortunio al legamento crociato, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Meret",
+      "status": "INJURED",
+      "note": "frattura della quinta vertebra lombare, ipotesi rientro da gennaio"
+    },
+    {
+      "name": "Buongiorno",
+      "status": "INJURED",
+      "note": "problema al menisco del ginocchio destro, rientro da fine dicembre"
+    },
+    {
+      "name": "Vergara",
+      "status": "INJURED",
+      "note": "lesione di alto grado del bicipite femorale della coscia sinistra, rientro da febbraio"
+    },
+    {
+      "name": "Neres",
+      "status": "INJURED",
+      "note": "problema fisico, assente contro il Milan"
+    },
+    {
+      "name": "Terracciano",
+      "status": "INJURED",
+      "note": "noie fisiche, da valutare contro Napoli"
+    },
+    {
+      "name": "Gabbia",
+      "status": "INJURED",
+      "note": "lesione del flessore della coscia sinistra con parziale interessamento tendineo, ipotesi rientro da fine febbraio"
+    },
+    {
+      "name": "Saelemaekers",
+      "status": "INJURED",
+      "note": "problema alla caviglia destra, ipotesi rientro da febbraio"
+    },
+    {
+      "name": "Loftus-Cheek",
+      "status": "INJURED",
+      "note": "lesione muscolare al flessore, da valutare convocazione contro il Napoli"
+    },
+    {
+      "name": "Rabiot",
+      "status": "INJURED",
+      "note": "lesione del muscolo bicipite femorale della coscia sinistra, ipotesi rientro dalla prima metà di gennaio"
+    },
+    {
+      "name": "Chukwueze",
+      "status": "INJURED",
+      "note": "rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra, ipotesi rientro da aprile"
+    },
+    {
+      "name": "Gila",
+      "status": "DOUBT",
+      "note": "infiammazione al tendine rotuleo, in dubbio dal 1' a Napoli"
+    },
+    {
+      "name": "Carnesecchi",
+      "status": "INJURED",
+      "note": "lesione del menisco mediale del ginocchio sinistro, rientro da inizio gennaio"
+    },
+    {
+      "name": "Hien",
+      "status": "INJURED",
+      "note": "lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, rientro da metà dicembre"
+    },
+    {
+      "name": "Raspadori",
+      "status": "INJURED",
+      "note": "elongazione al bicipite femorale destro, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Ostigard",
+      "status": "INJURED",
+      "note": "problema fisico, ipotesi rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Colombo",
+      "status": "INJURED",
+      "note": "lesione del legamento crociato anteriore del ginocchio destro, stagione finita"
+    },
+    {
+      "name": "Baldanzi",
+      "status": "DOUBT",
+      "note": "noie fisiche, da valutare contro Atalanta"
+    },
+    {
+      "name": "Kolo Muani",
+      "status": "SUSPENDED",
+      "note": "Squalificato"
+    },
+    {
+      "name": "Cabal",
+      "status": "INJURED",
+      "note": "disinserzione parziale del tendine del muscolo lungo adduttore, rientro dalla metà di febbraio"
+    },
+    {
+      "name": "Locatelli",
+      "status": "INJURED",
+      "note": "rottura del menisco esterno del ginocchio, rientro in campo da febbraio"
+    },
+    {
+      "name": "Thuram K.",
+      "status": "INJURED",
+      "note": "sindrome femoro-rotulea, ipotesi rientro da metà gennaio"
+    },
+    {
+      "name": "Yildiz",
+      "status": "INJURED",
+      "note": "frattura metatarso piede sinistro, rientro dalla seconda metà di dicembre"
+    },
+    {
+      "name": "Grabara",
+      "status": "INJURED",
+      "note": "lesione al crociato anteriore del ginocchio destro, rientro da aprile"
+    },
+    {
+      "name": "Ngonge",
+      "status": "INJURED",
+      "note": "noie fisiche, assente contro la Juve"
+    },
+    {
+      "name": "Birindelli",
+      "status": "DOUBT",
+      "note": "noie fisiche, in dubbio dal 1' contro la Juve"
+    },
+    {
+      "name": "Akinsanmiro",
+      "status": "DOUBT",
+      "note": "noie fisiche, da valutare contro la Juventus"
+    },
+    {
+      "name": "Varela G.",
+      "status": "DOUBT",
+      "note": "noie muscolari, in dubbio dal 1' contro la Juventus"
+    }
+  ],
+  "players": [
+    {
+      "name": "Okoye",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Abankwah",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Kabasele",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Solet",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Vojvoda",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Lovric",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 85,
+      "scores": {
+        "fantaLineup": 85,
+        "fantaLab": 91,
+        "fantalgoritmo": 90,
+        "fantaculo": 93,
+        "fantaFormazione": 89,
+        "fantacalcioPedia": 90,
+        "comparatore": 88,
+        "fotMob": 91
+      }
+    },
+    {
+      "name": "Karlstrom",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Zarraga",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 75,
+      "scores": {
+        "fantaLineup": 75,
+        "fantaLab": 86,
+        "fantalgoritmo": 85,
+        "fantaculo": 88,
+        "fantaFormazione": 84,
+        "fantacalcioPedia": 85,
+        "comparatore": 83,
+        "fotMob": 86
+      }
+    },
+    {
+      "name": "Kamara H.",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ekkelenkamp",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Zaniolo",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Mrozek",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Padelli",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Alaba",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Palma",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Ebosse",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Arizala",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Chakvetadze",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Jovanovic",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Miller L.",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Unai Gomez",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Vinciati",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 15,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 54,
+        "fantalgoritmo": 53,
+        "fantaculo": 50,
+        "fantaFormazione": 52,
+        "fantacalcioPedia": 53,
+        "comparatore": 51,
+        "fotMob": 54
+      }
+    },
+    {
+      "name": "Bayo V.",
+      "team": "Udinese",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Palmisani",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Oyono A.",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Calvani",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Monterisi",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Bracaglia",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Masini",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Calò",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ghedjemis",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Schmid",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Zerbin",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Bobcek",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Desplanches",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Pisseri",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Omar Fayed",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Cittadini",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Terzic",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Akpoguma",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Amey",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Tchato",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Cichella",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Fini",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Hasa",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Grillitsch",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "El Azzouzi A.",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 52,
+        "fantalgoritmo": 51,
+        "fantaculo": 48,
+        "fantaFormazione": 50,
+        "fantacalcioPedia": 51,
+        "comparatore": 49,
+        "fotMob": 52
+      }
+    },
+    {
+      "name": "Raimondo",
+      "team": "Frosinone",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Kvernadze",
+      "team": "Frosinone",
+      "status": "DOUBT",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 58,
+        "fantalgoritmo": 57,
+        "fantaculo": 54,
+        "fantaFormazione": 56,
+        "fantacalcioPedia": 57,
+        "comparatore": 55,
+        "fotMob": 58
+      }
+    },
+    {
+      "name": "Caprile",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Zè Pedro",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Kofler",
+      "team": "Cagliari",
+      "status": "DOUBT",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 62,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Rodriguez Ju.",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Obert",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Adopo",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Winks",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Romano",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Fazzini",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Maldini",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Nzola",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Radunovic",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Sherri",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Sugawara",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Idrissi R.",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Aurelio",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Grandu",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Gagliardini",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Fadera",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Massolin",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Ciervo",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Sulev",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 52,
+        "fantalgoritmo": 51,
+        "fantaculo": 48,
+        "fantaFormazione": 50,
+        "fantacalcioPedia": 51,
+        "comparatore": 49,
+        "fotMob": 52
+      }
+    },
+    {
+      "name": "Trepy",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Sugamele",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 15,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 54,
+        "fantalgoritmo": 53,
+        "fantaculo": 50,
+        "fantaFormazione": 52,
+        "fantacalcioPedia": 53,
+        "comparatore": 51,
+        "fotMob": 54
+      }
+    },
+    {
+      "name": "Kevin Carlos",
+      "team": "Cagliari",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Stankovic F.",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Halhal",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Moreno M.",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Juan Jesus",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Hainaut",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Sohm",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Busio",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Perez K.",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Haps",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Yeboah J.",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Adams A.",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Montipò",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Schingtienne",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Gomes",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Mazzocchi",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Bella-Kotchap",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Sagrado",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Correia T.",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Helgason",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Dagasso",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Fernandez T.",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Basic",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Lauberbach",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Lisman",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Adorante",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Rrahmani Al.",
+      "team": "Venezia",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Falcone",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Veiga D.",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Siebert",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Tiago Gabriel",
+      "team": "Lecce",
+      "status": "DOUBT",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 62,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Gallo",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Coulibaly L.",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ngom",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Maleh",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "N'Dri",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Geubbels",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Monteiro J.",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Bleve",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Borbei",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Dembelè A.",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Ndaba",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Jean",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Gorter",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Fofana Sa.",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Fatah",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Esteban",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Stulic",
+      "team": "Lecce",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Muric",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Walukiewicz",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Idzes",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Caleta-Car",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Doig",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 75,
+      "scores": {
+        "fantaLineup": 75,
+        "fantaLab": 86,
+        "fantalgoritmo": 85,
+        "fantaculo": 88,
+        "fantaFormazione": 84,
+        "fantacalcioPedia": 85,
+        "comparatore": 83,
+        "fotMob": 86
+      }
+    },
+    {
+      "name": "Thorstvedt",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Matic",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Bakola",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Berardi",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Esposito Se.",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Laurientè",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Satalino",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Turati",
+      "team": "Sassuolo",
+      "status": "DOUBT",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 32,
+        "fantalgoritmo": 31,
+        "fantaculo": 28,
+        "fantaFormazione": 30,
+        "fantacalcioPedia": 31,
+        "comparatore": 29,
+        "fotMob": 32
+      }
+    },
+    {
+      "name": "Van Der Brempt",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Obrador",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Candè",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Odenthal",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Cinquegrano",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Pieragnolo",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 15,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 54,
+        "fantalgoritmo": 53,
+        "fantaculo": 50,
+        "fantaFormazione": 52,
+        "fantacalcioPedia": 53,
+        "comparatore": 51,
+        "fotMob": 54
+      }
+    },
+    {
+      "name": "Sulemana I.",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Ghion",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Lipani",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Dominguez B.",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Volpato",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Pierini",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Skjellerup",
+      "team": "Sassuolo",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Butez",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 70,
+      "scores": {
+        "fantaLineup": 70,
+        "fantaLab": 83,
+        "fantalgoritmo": 82,
+        "fantaculo": 85,
+        "fantaFormazione": 81,
+        "fantacalcioPedia": 82,
+        "comparatore": 80,
+        "fotMob": 83
+      }
+    },
+    {
+      "name": "Couto",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Ramon",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 85,
+      "scores": {
+        "fantaLineup": 85,
+        "fantaLab": 91,
+        "fantalgoritmo": 90,
+        "fantaculo": 93,
+        "fantaFormazione": 89,
+        "fantacalcioPedia": 90,
+        "comparatore": 88,
+        "fotMob": 91
+      }
+    },
+    {
+      "name": "Chalobah T.",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Valle",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Perrone",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Da Cunha",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Diao",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Paz N.",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Baturina",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Douvikas",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 85,
+      "scores": {
+        "fantaLineup": 85,
+        "fantaLab": 91,
+        "fantalgoritmo": 90,
+        "fantaculo": 93,
+        "fantaFormazione": 89,
+        "fantacalcioPedia": 90,
+        "comparatore": 88,
+        "fotMob": 91
+      }
+    },
+    {
+      "name": "Sanchez Ro.",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Vigorito",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Smolcic I.",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Kaiki",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Kempf",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Goldaniga",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Kambwala",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Dossena",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Lahdo",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 52,
+        "fantalgoritmo": 51,
+        "fantaculo": 48,
+        "fantaFormazione": 50,
+        "fantacalcioPedia": 51,
+        "comparatore": 49,
+        "fotMob": 52
+      }
+    },
+    {
+      "name": "Ricci S.",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Papaccioli",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Caqueret",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Addai",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Liberali",
+      "team": "Como",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Skorupski",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Darmian",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Casale",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Theate",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Zortea",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Pobega",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ferguson",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Miranda J.",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 65,
+      "scores": {
+        "fantaLineup": 65,
+        "fantaLab": 80,
+        "fantalgoritmo": 79,
+        "fantaculo": 82,
+        "fantaFormazione": 78,
+        "fantacalcioPedia": 79,
+        "comparatore": 77,
+        "fotMob": 80
+      }
+    },
+    {
+      "name": "Orsolini",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Cambiaghi",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Piccoli",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Pessina Mas.",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Alhassane",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Heggem",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "De Silvestri",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Vitik",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Helland",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Moro N.",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Amondarain",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Libra",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "El Azzouzi O.",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Mbangula",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Bernardeschi",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Odgaard",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Dovbyk",
+      "team": "Bologna",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Mandas",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Floriani Mussolini",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Doekhi",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 75,
+      "scores": {
+        "fantaLineup": 75,
+        "fantaLab": 86,
+        "fantalgoritmo": 85,
+        "fantaculo": 88,
+        "fantaFormazione": 84,
+        "fantacalcioPedia": 85,
+        "comparatore": 83,
+        "fotMob": 86
+      }
+    },
+    {
+      "name": "Provstgaard",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Tavares N.",
+      "team": "Lazio",
+      "status": "DOUBT",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 62,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Frattesi",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Belahyane",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Taylor K.",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Isaksen",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Noslin",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Zaccagni",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Motta",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Renzetti",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Leite",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Lazzari",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Pellegrini Lu.",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Pedraza",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Rovella",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Cataldi",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Przyborek",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 52,
+        "fantalgoritmo": 51,
+        "fantaculo": 48,
+        "fantaFormazione": 50,
+        "fantacalcioPedia": 51,
+        "comparatore": 49,
+        "fotMob": 52
+      }
+    },
+    {
+      "name": "Cancellieri",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Gudmundsson A.",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Pinamonti",
+      "team": "Lazio",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Svilar",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Mancini",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ndicka",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Hermoso",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Lulli",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Cristante",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Konè M.",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Molina N.",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Soulè",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Dybala",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Malen",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Gollini",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "De Marzi",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Koulierakis",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Balerdi",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Ghilardi",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Pisilli",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "De Roon",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Mora",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Castro S.",
+      "team": "Roma",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Provedel",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 70,
+      "scores": {
+        "fantaLineup": 70,
+        "fantaLab": 83,
+        "fantalgoritmo": 82,
+        "fantaculo": 85,
+        "fantaFormazione": 81,
+        "fantacalcioPedia": 82,
+        "comparatore": 80,
+        "fotMob": 83
+      }
+    },
+    {
+      "name": "Bisseck",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 85,
+      "scores": {
+        "fantaLineup": 85,
+        "fantaLab": 91,
+        "fantalgoritmo": 90,
+        "fantaculo": 93,
+        "fantaFormazione": 89,
+        "fantacalcioPedia": 90,
+        "comparatore": 88,
+        "fotMob": 91
+      }
+    },
+    {
+      "name": "Akanji",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 70,
+      "scores": {
+        "fantaLineup": 70,
+        "fantaLab": 83,
+        "fantalgoritmo": 82,
+        "fantaculo": 85,
+        "fantaFormazione": 81,
+        "fantacalcioPedia": 82,
+        "comparatore": 80,
+        "fotMob": 83
+      }
+    },
+    {
+      "name": "Pavard",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Spence",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Barella",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Zielinski",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 70,
+      "scores": {
+        "fantaLineup": 70,
+        "fantaLab": 83,
+        "fantalgoritmo": 82,
+        "fantaculo": 85,
+        "fantaFormazione": 81,
+        "fantacalcioPedia": 82,
+        "comparatore": 80,
+        "fotMob": 83
+      }
+    },
+    {
+      "name": "Jones C.",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Dimarco",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Thuram",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Martinez L.",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Martinez Jo.",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Di Gennaro",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Stones",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Diouf",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Mkhitaryan",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Stankovic A.",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Luis Henrique",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Sucic P.",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Lavelli",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 52,
+        "fantalgoritmo": 51,
+        "fantaculo": 48,
+        "fantaFormazione": 50,
+        "fantacalcioPedia": 51,
+        "comparatore": 49,
+        "fotMob": 52
+      }
+    },
+    {
+      "name": "Esposito F.P.",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Bonny",
+      "team": "Inter",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Perri",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Coco",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ismajli",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Comuzzo",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Patterson",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Vlasic",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Mandragora",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Casadei",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Fortini",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Simeone",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Adams C.",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Mascardi",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Siviero",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Comert",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Biraghi",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 52,
+        "fantalgoritmo": 51,
+        "fantaculo": 48,
+        "fantaFormazione": 50,
+        "fantacalcioPedia": 51,
+        "comparatore": 49,
+        "fotMob": 52
+      }
+    },
+    {
+      "name": "Gineitis",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Fitz-Jim",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Aboukhlal",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Braganca",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Ilkhan",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Oristanio",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Pellegri",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Kulenovic",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Zapata D.",
+      "team": "Torino",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Daffara",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Diego Carlos",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Troilo",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ndiaye",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Delprato",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Bernabè",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Nicolussi Caviglia",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 75,
+      "scores": {
+        "fantaLineup": 75,
+        "fantaLab": 86,
+        "fantalgoritmo": 85,
+        "fantaculo": 88,
+        "fantaFormazione": 84,
+        "fantacalcioPedia": 85,
+        "comparatore": 83,
+        "fotMob": 86
+      }
+    },
+    {
+      "name": "Keita M.",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Valeri",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Elphege",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 85,
+      "scores": {
+        "fantaLineup": 85,
+        "fantaLab": 91,
+        "fantalgoritmo": 90,
+        "fantaculo": 93,
+        "fantaFormazione": 89,
+        "fantacalcioPedia": 90,
+        "comparatore": 88,
+        "fotMob": 91
+      }
+    },
+    {
+      "name": "Lontani",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Corvi",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Ghidotti",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Carboni F.",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Drobnic",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Konate A.",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 15,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 54,
+        "fantalgoritmo": 53,
+        "fantaculo": 50,
+        "fantaFormazione": 52,
+        "fantacalcioPedia": 53,
+        "comparatore": 51,
+        "fotMob": 54
+      }
+    },
+    {
+      "name": "Cremaschi",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Ordonez C.",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Sierro",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Almqvist",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Diallo O.",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Tourè E.",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Frigan",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Romero D.",
+      "team": "Parma",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "De Gea",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Jimenez A.",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Dragusin",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ranieri L.",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Joao Mario",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ndour",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Oulai",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Brescianini",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Mastantuono",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Pellegrino M.",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Goncalves P.",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Christensen O.",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Lezzerini",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Dodò",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Njie",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Fagioli",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Atta",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Gnonto",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Beto",
+      "team": "Fiorentina",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Milinkovic-Savic V.",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Di Lorenzo",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Rrahmani",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Beukema",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Spinazzola",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 75,
+      "scores": {
+        "fantaLineup": 75,
+        "fantaLab": 86,
+        "fantalgoritmo": 85,
+        "fantaculo": 88,
+        "fantaFormazione": 84,
+        "fantacalcioPedia": 85,
+        "comparatore": 83,
+        "fotMob": 86
+      }
+    },
+    {
+      "name": "De Bruyne",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Gilmour",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "McTominay",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Politano",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Hojlund",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Lang",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Contini",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Marin R.",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Olivera",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Favasuli",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Badiashile",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Marianucci",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Zambo Anguissa",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Lobotka",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Giovane",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Santos A.",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Lucca",
+      "team": "Napoli",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Maignan",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Gila",
+      "team": "Milan",
+      "status": "DOUBT",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 62,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "De Winter",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Pavlovic",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Moreira",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Musah",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Modric",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Bartesaghi",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Cissè A.",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Pulisic",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ramos G.",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Torriani",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Tomori",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Estupinan",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Diawara S.",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Terracciano F.",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Jashari",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Comotto",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Hutchinson",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Camarda",
+      "team": "Milan",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Sportiello",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Bellanova",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Scalvini",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Kristensen T.",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 85,
+      "scores": {
+        "fantaLineup": 85,
+        "fantaLab": 91,
+        "fantalgoritmo": 90,
+        "fantaculo": 93,
+        "fantaFormazione": 89,
+        "fantacalcioPedia": 90,
+        "comparatore": 88,
+        "fotMob": 91
+      }
+    },
+    {
+      "name": "Zappacosta",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Kessiè",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Ederson D.S.",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Elmas",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 85,
+      "scores": {
+        "fantaLineup": 85,
+        "fantaLab": 91,
+        "fantalgoritmo": 90,
+        "fantaculo": 93,
+        "fantaFormazione": 89,
+        "fantacalcioPedia": 90,
+        "comparatore": 88,
+        "fotMob": 91
+      }
+    },
+    {
+      "name": "De Ketelaere",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Zalewski",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Krstovic",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Pompei",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Sonzogni",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Obric",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Kolasinac",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Kossounou",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Bernasconi",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Pasalic",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Samardzic",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Rowe",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Gaetano",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Sulemana K.",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Scamacca",
+      "team": "Atalanta",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Bijlow",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ehizibue",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Marcandalli",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Vasquez",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ellertsson",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Frendrup",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Sow",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Traorè Hj.",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Mitaj",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Messias",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Osmajic",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Stolz",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Sommariva",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Otoa",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Sabelli",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Drameh",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Puczka",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Doucouré M.",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 52,
+        "fantalgoritmo": 51,
+        "fantaculo": 48,
+        "fantaFormazione": 50,
+        "fantacalcioPedia": 51,
+        "comparatore": 49,
+        "fotMob": 52
+      }
+    },
+    {
+      "name": "Wiafe",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "El Shaarawy",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Venturino",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Amorim",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Baldanzi",
+      "team": "Genoa",
+      "status": "DOUBT",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 45,
+        "fantalgoritmo": 44,
+        "fantaculo": 41,
+        "fantaFormazione": 43,
+        "fantacalcioPedia": 44,
+        "comparatore": 42,
+        "fotMob": 45
+      }
+    },
+    {
+      "name": "Meichtry",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    },
+    {
+      "name": "Vitinha O.",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Havel",
+      "team": "Genoa",
+      "status": "OK",
+      "titolarita_pct": 35,
+      "scores": {
+        "fantaLineup": 35,
+        "fantaLab": 65,
+        "fantalgoritmo": 64,
+        "fantaculo": 61,
+        "fantaFormazione": 63,
+        "fantacalcioPedia": 64,
+        "comparatore": 62,
+        "fotMob": 65
+      }
+    },
+    {
+      "name": "Vicario",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Kalulu",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Bremer",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Lucumì",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "McKennie",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Douglas Luiz",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 77,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Koopmeiners",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Celik",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Conceicao",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Alajbegovic",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Woltemade",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Neto",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Pinsoglio",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Kelly L.",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Gatti",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Rugani",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Cambiaso",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Sarr P.",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Gonzalez N.",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Zhegrova",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Ekhator",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Boga",
+      "team": "Juventus",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Thiam",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Kouadio",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Ziolkowski",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Lucchesi",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 70,
+      "scores": {
+        "fantaLineup": 70,
+        "fantaLab": 83,
+        "fantalgoritmo": 82,
+        "fantaculo": 85,
+        "fantaFormazione": 81,
+        "fantacalcioPedia": 82,
+        "comparatore": 80,
+        "fotMob": 83
+      }
+    },
+    {
+      "name": "Birindelli",
+      "team": "Monza",
+      "status": "DOUBT",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 62,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Colombo L.",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 80,
+      "scores": {
+        "fantaLineup": 80,
+        "fantaLab": 88,
+        "fantalgoritmo": 87,
+        "fantaculo": 90,
+        "fantaFormazione": 86,
+        "fantacalcioPedia": 87,
+        "comparatore": 85,
+        "fotMob": 88
+      }
+    },
+    {
+      "name": "Pessina",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Mangas",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Robinson J.",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 90,
+      "scores": {
+        "fantaLineup": 90,
+        "fantaLab": 93,
+        "fantalgoritmo": 92,
+        "fantaculo": 95,
+        "fantaFormazione": 91,
+        "fantacalcioPedia": 92,
+        "comparatore": 90,
+        "fotMob": 93
+      }
+    },
+    {
+      "name": "Mota",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 80,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Varela G.",
+      "team": "Monza",
+      "status": "DOUBT",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 63,
+        "fantalgoritmo": 62,
+        "fantaculo": 65,
+        "fantaFormazione": 61,
+        "fantacalcioPedia": 62,
+        "comparatore": 60,
+        "fotMob": 63
+      }
+    },
+    {
+      "name": "Tornqvist",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 5,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 49,
+        "fantalgoritmo": 48,
+        "fantaculo": 45,
+        "fantaFormazione": 47,
+        "fantacalcioPedia": 48,
+        "comparatore": 46,
+        "fotMob": 49
+      }
+    },
+    {
+      "name": "Strajnar",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 1,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 47,
+        "fantalgoritmo": 46,
+        "fantaculo": 43,
+        "fantaFormazione": 45,
+        "fantacalcioPedia": 46,
+        "comparatore": 44,
+        "fotMob": 47
+      }
+    },
+    {
+      "name": "Goglichidze",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Bakoune",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 30,
+      "scores": {
+        "fantaLineup": 30,
+        "fantaLab": 62,
+        "fantalgoritmo": 61,
+        "fantaculo": 58,
+        "fantaFormazione": 60,
+        "fantacalcioPedia": 61,
+        "comparatore": 59,
+        "fotMob": 62
+      }
+    },
+    {
+      "name": "Carboni A.",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 40,
+      "scores": {
+        "fantaLineup": 40,
+        "fantaLab": 67,
+        "fantalgoritmo": 66,
+        "fantaculo": 63,
+        "fantaFormazione": 65,
+        "fantacalcioPedia": 66,
+        "comparatore": 64,
+        "fotMob": 67
+      }
+    },
+    {
+      "name": "Antov",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 52,
+        "fantalgoritmo": 51,
+        "fantaculo": 48,
+        "fantaFormazione": 50,
+        "fantacalcioPedia": 51,
+        "comparatore": 49,
+        "fotMob": 52
+      }
+    },
+    {
+      "name": "Maye",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 20,
+      "scores": {
+        "fantaLineup": 20,
+        "fantaLab": 57,
+        "fantalgoritmo": 56,
+        "fantaculo": 53,
+        "fantaFormazione": 55,
+        "fantacalcioPedia": 56,
+        "comparatore": 54,
+        "fotMob": 57
+      }
+    },
+    {
+      "name": "Foe Ondoa",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Tourè I.",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Mout",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Folorunsho",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 55,
+      "scores": {
+        "fantaLineup": 55,
+        "fantaLab": 75,
+        "fantalgoritmo": 74,
+        "fantaculo": 71,
+        "fantaFormazione": 73,
+        "fantacalcioPedia": 74,
+        "comparatore": 72,
+        "fotMob": 75
+      }
+    },
+    {
+      "name": "Colpani",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 25,
+      "scores": {
+        "fantaLineup": 25,
+        "fantaLab": 60,
+        "fantalgoritmo": 59,
+        "fantaculo": 56,
+        "fantaFormazione": 58,
+        "fantacalcioPedia": 59,
+        "comparatore": 57,
+        "fotMob": 60
+      }
+    },
+    {
+      "name": "Akinsanmiro",
+      "team": "Monza",
+      "status": "DOUBT",
+      "titolarita_pct": 10,
+      "scores": {
+        "fantaLineup": 15,
+        "fantaLab": 37,
+        "fantalgoritmo": 36,
+        "fantaculo": 33,
+        "fantaFormazione": 35,
+        "fantacalcioPedia": 36,
+        "comparatore": 34,
+        "fotMob": 37
+      }
+    },
+    {
+      "name": "Zeballos",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 60,
+      "scores": {
+        "fantaLineup": 60,
+        "fantaLab": 78,
+        "fantalgoritmo": 77,
+        "fantaculo": 74,
+        "fantaFormazione": 76,
+        "fantacalcioPedia": 77,
+        "comparatore": 75,
+        "fotMob": 78
+      }
+    },
+    {
+      "name": "Cutrone",
+      "team": "Monza",
+      "status": "OK",
+      "titolarita_pct": 50,
+      "scores": {
+        "fantaLineup": 50,
+        "fantaLab": 73,
+        "fantalgoritmo": 72,
+        "fantaculo": 69,
+        "fantaFormazione": 71,
+        "fantacalcioPedia": 72,
+        "comparatore": 70,
+        "fotMob": 73
+      }
+    }
+  ]
 }
