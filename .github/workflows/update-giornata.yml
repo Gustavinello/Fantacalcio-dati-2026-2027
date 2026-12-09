@@ -1,0 +1,46 @@
+name: Aggiorna Giornata Fantacalcio
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Aggiorna giornata.json
+        run: |
+          python3 - << 'EOF'
+          import json
+          from datetime import datetime, timezone
+
+          payload = {
+              "giornata": 15,
+              "aggiornato_il": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+              "updates": [
+                  {"name": "Bastoni", "status": "INJURED", "note": "Out"},
+                  {"name": "Kolo Muani", "status": "SUSPENDED", "note": "Squalificato"},
+                  {"name": "Raspadori", "status": "DOUBT", "note": "In dubbio"}
+              ]
+          }
+
+          with open("giornata.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, ensure_ascii=False, indent=2)
+          EOF
+
+      - name: Salva modifiche su GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add giornata.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: aggiornamento automatico giornata.json"
+            git push
+          fi
