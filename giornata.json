@@ -1,0 +1,21 @@
+{
+  "giornata": 15,
+  "aggiornato_il": "2026-12-09",
+  "updates": [
+    {
+      "name": "Bastoni",
+      "status": "INJURED",
+      "note": "Out 15a giornata"
+    },
+    {
+      "name": "Kolo Muani",
+      "status": "SUSPENDED",
+      "note": "Squalificato"
+    },
+    {
+      "name": "Raspadori",
+      "status": "DOUBT",
+      "note": "In dubbio"
+    }
+  ]
+}
